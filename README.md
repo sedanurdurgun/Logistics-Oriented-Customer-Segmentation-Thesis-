@@ -1,2 +1,2 @@
 # Logistics-Oriented-Customer-Segmentation-Thesis-
-Customer Segmentation &amp; Logistics Analysis using K-Means, RFM, and Supply Chain data. Features PCA visualization and Silhouette Score evaluation.
+Analyzed customer behavior using real-world supply chain data by combining RFM and logistics delay metrics. Performed customer segmentation with K-Means clustering and selected the optimal number of clusters using the Elbow Method. Model quality was evaluated using Silhouette Score and PCA visualization.
